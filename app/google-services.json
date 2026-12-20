@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "1040496998593-04881j3977o0vk7iffe268oohk59gg2n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "id.loveduo.app",
+            "certificate_hash": "a57b7f3d19d5b875b79cda3d26efd487dabb8cff"
+          }
+        },
+        {
           "client_id": "1040496998593-k1lvqo15o0c1fssm0fhpcgroiik517t6.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
